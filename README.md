@@ -201,14 +201,13 @@ python headless_client_v2.py
 | `token_capture.py`、`star_token_extract.py`、`multi_token.py`、`injector.py` | 高敏感度的本地凭据/进程研究脚本 |
 | `proto/` | 研究重建的 Proto 定义 |
 | `rpc_method_map/` | RPC 方法证据快照 |
-| `*_Report_*.md`、`CAPTURE_CHECKLIST.md` | 历史研究报告与操作检查表 |
 
 ## 已知限制
 
 - 没有官方协议规范或兼容性保证。
 - 没有自动处理游戏版本漂移、证书策略、反作弊策略或平台登录生命周期。
 - RPC 方法名不等于完整语义确认；方法 ID、字段布局和方向仍需独立证据。
-- 部分历史报告和研究脚本保留旧研究目录示例，公开仓库并不包含其引用的全部原始材料。
+- 部分研究脚本保留旧研究目录示例，公开仓库并不包含其引用的全部原始材料。
 - `live_test.py`、`replay_full.py`、进程内存和多账号相关脚本是研究草稿，不属于默认支持路径。
 - 项目没有经过安全审计，不应放置在公网监听器或生产账号旁运行。
 
