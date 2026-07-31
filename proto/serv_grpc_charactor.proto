@@ -1,0 +1,149 @@
+syntax = "proto3";
+
+import "enum_e_error_code.proto";
+import "stru_cancel_delete_char_reply.proto";
+import "stru_cancel_delete_char_request.proto";
+import "stru_create_char_reply.proto";
+import "stru_create_char_request.proto";
+import "stru_delete_char_reply.proto";
+import "stru_delete_char_request.proto";
+import "stru_exit_game_request.proto";
+import "stru_get_face_data_url_reply.proto";
+import "stru_get_face_data_url_request.proto";
+import "stru_get_face_push_list_reply.proto";
+import "stru_get_face_push_list_request.proto";
+import "stru_get_face_up_token_request.proto";
+import "stru_get_face_upload_data_reply.proto";
+import "stru_get_face_upload_data_request.proto";
+import "stru_login_reply.proto";
+import "stru_login_request.proto";
+import "stru_privilege_activate_reply.proto";
+import "stru_privilege_activate_request.proto";
+import "stru_reconnect_reply.proto";
+import "stru_reconnect_request.proto";
+import "stru_report_m_sdk_request.proto";
+import "stru_select_char_reply.proto";
+import "stru_select_char_request.proto";
+import "stru_sync_language_request.proto";
+import "stru_take_award_by_cd_key_request.proto";
+import "stru_upload_face_success_request.proto";
+
+package zproto;
+
+message GrpcCharactor {
+	message Login_Ret {
+		LoginReply ret = 1 [json_name = "ret"];
+	}
+
+	message Login {
+		LoginRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message CreateChar_Ret {
+		CreateCharReply ret = 1 [json_name = "ret"];
+	}
+
+	message CreateChar {
+		CreateCharRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message SelectChar_Ret {
+		SelectCharReply ret = 1 [json_name = "ret"];
+	}
+
+	message SelectChar {
+		SelectCharRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message DeleteChar_Ret {
+		DeleteCharReply ret = 1 [json_name = "ret"];
+	}
+
+	message DeleteChar {
+		DeleteCharRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message Reconnect_Ret {
+		ReconnectReply ret = 1 [json_name = "ret"];
+	}
+
+	message Reconnect {
+		ReconnectRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message ExitGame {
+		ExitGameRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message ReportMSdk_Ret {
+		EErrorCode ret = 1 [json_name = "ret"];
+	}
+
+	message ReportMSdk {
+		ReportMSdkRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message GetFaceUpToken {
+		GetFaceUpTokenRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message UploadFaceSuccess_Ret {
+		EErrorCode ret = 1 [json_name = "ret"];
+	}
+
+	message UploadFaceSuccess {
+		UploadFaceSuccessRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message GetFaceUploadData_Ret {
+		GetFaceUploadDataReply ret = 1 [json_name = "ret"];
+	}
+
+	message GetFaceUploadData {
+		GetFaceUploadDataRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message GetFaceDataUrl_Ret {
+		GetFaceDataUrlReply ret = 1 [json_name = "ret"];
+	}
+
+	message GetFaceDataUrl {
+		GetFaceDataUrlRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message CancelDeleteChar_Ret {
+		CancelDeleteCharReply ret = 1 [json_name = "ret"];
+	}
+
+	message CancelDeleteChar {
+		CancelDeleteCharRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message PrivilegeActivate_Ret {
+		PrivilegeActivateReply ret = 1 [json_name = "ret"];
+	}
+
+	message PrivilegeActivate {
+		PrivilegeActivateRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message TakeAwardByCdKey_Ret {
+		EErrorCode ret = 1 [json_name = "ret"];
+	}
+
+	message TakeAwardByCdKey {
+		TakeAwardByCdKeyRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message SyncLanguage {
+		SyncLanguageRequest vRequest = 1 [json_name = "vRequest"];
+	}
+
+	message GetFacePushList_Ret {
+		GetFacePushListReply ret = 1 [json_name = "ret"];
+	}
+
+	message GetFacePushList {
+		GetFacePushListRequest vRequest = 1 [json_name = "vRequest"];
+	}
+}

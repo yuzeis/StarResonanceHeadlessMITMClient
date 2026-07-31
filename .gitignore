@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+AccountKeyTest*.txt
+*credentials*.txt
+tokens/
+token_pool/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Captures, reassembled streams, and generated analysis
+*.cap
+*.pcap
+*.pcapng
+*.bin
+logs/
+analysis*/
+diff_analysis_output/
+out/
+
+# Local research scratch files and task records
+_decode_login.py
+_find_uin.py
+DeepseekTasksRec.md
+OpusTask.md
+Rec.md
